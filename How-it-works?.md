@@ -4,7 +4,6 @@ Parrot.js is a **Chrome Extension** that automates the process of searching and 
 
 > 📌 This extension opens a side panel that lets you queue words, manage downloads, and handle not-found entries — all from within your browser.
 
-![Side Panel Screenshot](![](https://github.com/nickname137/Parrot.js/blob/main/sidepanel.png))
 ![](https://github.com/nickname137/Parrot.js/blob/main/sidepanel.png)
 ---
 
@@ -14,7 +13,6 @@ Parrot.js is a **Chrome Extension** that automates the process of searching and 
 - 🗣️ Filter by accent (English, Spanish, Portuguese)
 - 📥 Download up to N audio files per word
 - 🏷️ Custom file naming with patterns and optional tags
-- ✅ Handles download completion, errors, and login
 - 🛑 Pause, resume, and clear controls
 
 ---
@@ -23,7 +21,7 @@ Parrot.js is a **Chrome Extension** that automates the process of searching and 
 
 ### Language & Accent
 
-- Select a **language** available on Forvo.
+- Select a **language**.
 - Choose an **accent** (only appears for English, Spanish, Portuguese).
 
 ---
@@ -32,7 +30,7 @@ Parrot.js is a **Chrome Extension** that automates the process of searching and 
 
 | Field | Description |
 |-------|-------------|
-| **Words to Search** | Paste or enter multiple words (one per line). |
+| **Words to Search** | Paste or enter multiple words (one per line or separated by a comma). |
 | **Not Found Words** | Automatically populated if a word is not found. |
 | **Download Limit** | Max number of audio files per word. |
 | **Name Pattern** | Filename format. |
@@ -44,10 +42,10 @@ Parrot.js is a **Chrome Extension** that automates the process of searching and 
 
 | Pattern | Example Filename |
 |---------|------------------|
-| `word` | `lead.mp3` |
-| `accent` | `lead_en_uk.mp3` |
-| `tag` | `lead_verbs.mp3` |
-| `all` | `lead_en_uk_verbs.mp3` |
+| `word_1.mp3` | `lead.mp3` |
+| `word_en_uk_1.mp3` | `lead_en_uk.mp3` |
+| `word_tag_1.mp3` | `lead_verbs.mp3` |
+| `word_en_uk_tag_1.mp3` | `lead_en_uk_verbs.mp3` |
 
 > ⚠️ If **Download Limit** is `1`, the filename does not include index numbers.
 
@@ -55,7 +53,7 @@ Parrot.js is a **Chrome Extension** that automates the process of searching and 
 
 ### 🧭 Control Buttons
 
-#### "Words to Search" Section
+#### "Words for Searching" Section
 
 | Button | Description |
 |--------|-------------|
@@ -92,7 +90,7 @@ Parrot.js is a **Chrome Extension** that automates the process of searching and 
    - `waitForDownloadComplete()` ensures sequential downloading.
 
 5. **Login Handling:**
-   - If logged out, opens a login tab and resumes after logging in.
+   - If logged out, opens a login tab.
 
 ---
 
@@ -102,7 +100,7 @@ Parrot.js is a **Chrome Extension** that automates the process of searching and 
 |------|----------|
 | **Word Not Found** | Added to “Not Found Words” list. |
 | **User Logged Out** | Redirects to login, resumes queue afterward. |
-| **Interrupted Download** | Logs a warning, moves to next file. |
+| **Interrupted Download** | Logs a warning(devTools console), moves to next file. |
 | **Pause** | Halts processing, retains state. |
 | **Clear** | Empties queue and resets. |
 
@@ -144,8 +142,8 @@ Downloads begin. Missing words are recorded in the "Not Found Words" field.
 
 | Problem | Solution |
 |---------|----------|
-| **No downloads?** | Ensure you're logged into Forvo |
-| **Missing audio?** | Check spelling or try a different accent |
+| **No downloads?** | Ensure you're logged into Forvo. Check Downloads folder |
+| **Missing audio?** | Check spelling or try a different accent. |
 | **Paused?** | Click **Resume** to continue |
 | **Clearing not working?** | Refresh Forvo.com, then try again |
 
