@@ -4,7 +4,7 @@ Parrot.js is a **Chrome Extension** that automates the process of searching and 
 
 > 📌 This extension opens a side panel that lets you queue words, manage downloads, and handle not-found entries — all from within your browser.
 
-![Side Panel Screenshot](sidepanel.png)
+![Side Panel Screenshot](![](https://github.com/nickname137/Parrot.js/blob/main/sidepanel.png))
 
 ---
 
