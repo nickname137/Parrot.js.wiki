@@ -60,7 +60,7 @@ Parrot.js is a **Chrome Extension** that automates the process of searching and 
 | **Start** | Begins download. Resumes paused or interrupted tasks. |
 | **Resume** | Resumes if paused or after login. |
 | **Pause** | Pauses all active downloads/searches. |
-| **Clear** | Clears queue and resets state. |
+| **Reset** | Clears queue and resets state. |
 
 #### "Not Found Words" Section
 
@@ -102,7 +102,7 @@ Parrot.js is a **Chrome Extension** that automates the process of searching and 
 | **User Logged Out** | Redirects to login, resumes queue afterward. |
 | **Interrupted Download** | Logs a warning(devTools console), moves to next file. |
 | **Pause** | Halts processing, retains state. |
-| **Clear** | Empties queue and resets. |
+| **Reset** | Empties queue and resets. |
 
 ---
 
